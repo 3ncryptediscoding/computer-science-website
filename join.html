@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join · Computer Science Club · American United School, Kuwait</title>
+    <meta name="description" content="Join the Computer Science Club at American United School, Kuwait. All skill levels welcome.">
+    <meta name="author" content="Veer Singh Sahni">
+    <link rel="canonical" href="https://computerscienceclub.netlify.app/join.html">
+    <meta property="og:title" content="Join · Computer Science Club · American United School, Kuwait">
+    <meta property="og:description" content="Join the Computer Science Club at American United School, Kuwait. All skill levels welcome.">
+    <meta property="og:url" content="https://computerscienceclub.netlify.app/join.html">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-title">
+        <div class="wrapper">
+            <img class="AUS" src="AUS_Logo.png" alt="American United School">
+            <div class="text-box">
+                <h1>Computer Science Club</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li class="head"><a href="index.html">HOME</a></li>
+                    <li class="head"><a href="events.html">EVENTS</a></li>
+                    <li class="head"><a href="gallery.html">GALLERY</a></li>
+                    <li class="head"><a href="about.html">ABOUT</a></li>
+                    <li class="head"><a href="contact.html">CONTACT</a></li>
+                    <li class="head"><a href="join.html" class="active" aria-current="page">JOIN</a></li>
+                </ul>
+            </nav>
+            <div class="line" style="width: 100%;"></div>
+        </div>
+    </header>
+    <header>
+        <div id="slider">
+            <figure>
+                <img src="Banner_Landing.png" alt="Image">
+                <img src="Banner_Explore.png" alt="Image">
+                <img src="Banner_Code.png" alt="Image">
+                <img src="Banner_Learn.png" alt="Image">
+                <img src="Banner_Landing.png" alt="Image">
+            </figure>
+        </div>
+    </header>
+
+    <section class="hero page-hero">
+        <p class="hero-kicker">Join us</p>
+        <h1 class="hero-title">Become a member</h1>
+        <p class="hero-text">Every skill level is welcome, from your first line of code to your hundredth project.</p>
+    </section>
+
+    <section class="block split">
+        <div class="benefits">
+            <h2 class="block-title">What you get</h2>
+            <div class="tile-grid one-col">
+                <div class="tile"><h3>Talks &amp; workshops</h3><p>Engaging computer science talks and hands-on technical sessions.</p></div>
+                <div class="tile"><h3>Social events</h3><p>Catered get-togethers, meet-and-greets and game nights.</p></div>
+                <div class="tile"><h3>A real network</h3><p>Fellow computer science students, mentors and accomplished graduates.</p></div>
+                <div class="tile"><h3>Projects that matter</h3><p>Build with a team, like the video game we're making for a 2027 game jam.</p></div>
+            </div>
+            <img class="join-photo" src="1.png" alt="Club members coding together">
+        </div>
+        <form class="form-card" name="join" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="join">
+            <h3>Sign up</h3>
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" type="text" id="name" name="name" required>
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" type="email" id="email" name="email" required>
+            <label class="form-label" for="grade">Grade level</label>
+            <select class="form-input" id="grade" name="grade" required>
+                <option value="">Choose your grade</option>
+                <option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+            </select>
+            <label class="form-label" for="experience">How much coding experience do you have?</label>
+            <select class="form-input" id="experience" name="experience" required>
+                <option value="">Choose one</option>
+                <option>None yet</option><option>A little (Scratch, simple projects)</option><option>Some (I can write small programs)</option><option>A lot (I build my own projects)</option>
+            </select>
+            <label class="check-row"><input type="checkbox" name="learn-to-code" value="Yes"> I want to learn how to code (one-on-one help from Veer)</label>
+            <label class="form-label" for="questions">Any questions or suggestions?</label>
+            <textarea class="form-input" id="questions" name="questions" rows="4"></textarea>
+            <button class="cta cta-primary" type="submit">Join the club</button>
+        </form>
+    </section>
+
+    <section class="block learn" id="learn">
+        <div class="learn-intro">
+            <p class="hero-kicker">Learn to code</p>
+            <h2 class="block-title">Book a session with Veer</h2>
+            <p>Never written a line of code? That's fine. Veer, the club's founder, has taught several of our members to code from scratch. Book a session and he'll start wherever you are.</p>
+            <ul class="learn-list">
+                <li>No experience needed</li>
+                <li>Python, websites, game design or electronics</li>
+                <li>Free for AUS students</li>
+            </ul>
+        </div>
+        <form class="form-card" name="learn-to-code" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="learn-to-code">
+            <h3>Request a session</h3>
+            <label class="form-label" for="l-name">Name</label>
+            <input class="form-input" type="text" id="l-name" name="name" required>
+            <label class="form-label" for="l-email">Email</label>
+            <input class="form-input" type="email" id="l-email" name="email" required>
+            <label class="form-label" for="l-grade">Grade level</label>
+            <select class="form-input" id="l-grade" name="grade" required>
+                <option value="">Choose your grade</option>
+                <option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+            </select>
+            <label class="form-label" for="l-topic">What do you want to learn?</label>
+            <select class="form-input" id="l-topic" name="topic" required>
+                <option value="">Choose one</option>
+                <option>The basics: my first program</option><option>Python</option><option>Building a website</option><option>Making a game</option><option>Electronics and Arduino</option><option>Not sure yet</option>
+            </select>
+            <label class="form-label" for="l-time">When works best for you?</label>
+            <select class="form-input" id="l-time" name="preferred-time" required>
+                <option value="">Choose one</option>
+                <option>During a Day 1 club meeting (11:30am to 12:00pm)</option><option>Lunch break</option><option>After school</option><option>Online</option>
+            </select>
+            <label class="form-label" for="l-notes">Anything Veer should know?</label>
+            <textarea class="form-input" id="l-notes" name="notes" rows="3"></textarea>
+            <button class="cta cta-primary" type="submit">Request a session</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="events.html">EVENTS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <p>© Computer Science Club</p>
+            <p class="founder-credit">Founded in 2023 by <a href="https://www.veersahni.com/" target="_blank" rel="noopener">Veer Singh Sahni</a> · American United School, Kuwait</p>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
