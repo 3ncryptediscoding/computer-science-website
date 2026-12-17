@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact · Computer Science Club · American United School, Kuwait</title>
+    <meta name="description" content="Contact the Computer Science Club at American United School, Kuwait.">
+    <meta name="author" content="Veer Singh Sahni">
+    <link rel="canonical" href="https://computerscienceclub.netlify.app/contact.html">
+    <meta property="og:title" content="Contact · Computer Science Club · American United School, Kuwait">
+    <meta property="og:description" content="Contact the Computer Science Club at American United School, Kuwait.">
+    <meta property="og:url" content="https://computerscienceclub.netlify.app/contact.html">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-title">
+        <div class="wrapper">
+            <img class="AUS" src="AUS_Logo.png" alt="American United School">
+            <div class="text-box">
+                <h1>Computer Science Club</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li class="head"><a href="index.html">HOME</a></li>
+                    <li class="head"><a href="events.html">EVENTS</a></li>
+                    <li class="head"><a href="gallery.html">GALLERY</a></li>
+                    <li class="head"><a href="about.html">ABOUT</a></li>
+                    <li class="head"><a href="contact.html" class="active" aria-current="page">CONTACT</a></li>
+                    <li class="head"><a href="join.html">JOIN</a></li>
+                </ul>
+            </nav>
+            <div class="line" style="width: 100%;"></div>
+        </div>
+    </header>
+    <header>
+        <div id="slider">
+            <figure>
+                <img src="Banner_Landing.png" alt="Image">
+                <img src="Banner_Explore.png" alt="Image">
+                <img src="Banner_Code.png" alt="Image">
+                <img src="Banner_Learn.png" alt="Image">
+                <img src="Banner_Landing.png" alt="Image">
+            </figure>
+        </div>
+    </header>
+
+    <section class="hero page-hero">
+        <p class="hero-kicker">Contact</p>
+        <h1 class="hero-title">Get in touch</h1>
+        <p class="hero-text">Questions about the club, an idea for an event, or want to speak at a session? Send us a message.</p>
+    </section>
+
+    <section class="block split">
+        <form class="form-card" name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" type="text" id="name" name="name" required>
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" type="email" id="email" name="email" required>
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-input" id="message" name="message" rows="5" required></textarea>
+            <button class="cta cta-primary" type="submit">Send message</button>
+        </form>
+        <aside class="info-card">
+            <h3>Club info</h3>
+            <p><b>Where:</b> American United School, Kuwait</p>
+            <p><b>When:</b> Day 1, 11:30am to 12:00pm</p>
+            <p><b>Advisor:</b> Ms. Juby</p>
+            <p><b>Founder &amp; President:</b> <a href="https://www.veersahni.com/" target="_blank" rel="noopener">Veer Singh Sahni</a></p>
+            <a class="cta cta-ghost" href="join.html">Want to join instead?</a>
+        </aside>
+    </section>
+
+
+    <footer>
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="events.html">EVENTS</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <p>© Computer Science Club</p>
+            <p class="founder-credit">Founded in 2023 by <a href="https://www.veersahni.com/" target="_blank" rel="noopener">Veer Singh Sahni</a> · American United School, Kuwait</p>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
